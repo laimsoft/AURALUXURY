@@ -1,0 +1,7 @@
+{
+  "name": "Aura Luxury Wellness & Spa",
+  "description": "An elegant, premium spa retreat website featuring a personalized AI wellness concierge and serene, nature-inspired design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
